@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/companies-directory/static/css/main.b959a73b.css",
+    "main.js": "/companies-directory/static/js/main.e5b2eefd.js",
+    "index.html": "/companies-directory/index.html",
+    "main.b959a73b.css.map": "/companies-directory/static/css/main.b959a73b.css.map",
+    "main.e5b2eefd.js.map": "/companies-directory/static/js/main.e5b2eefd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b959a73b.css",
+    "static/js/main.e5b2eefd.js"
+  ]
+}
