@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useEffect } from "react";
 import { useCompanies } from "./context/CompaniesContext";
 import {
   Box,
@@ -13,8 +13,7 @@ import {
   Select,
   MenuItem,
 } from "@mui/material";
-import ViewModuleIcon from "@mui/icons-material/ViewModule";
-import ViewListIcon from "@mui/icons-material/ViewList";
+
 import Filters from "./components/Filters";
 import CompanyList from "./components/CompaniesList";
 
