@@ -1,18 +1,6 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { useCompanies } from "./context/CompaniesContext";
-import {
-  Box,
-  Container,
-  Typography,
-  Grid,
-  Paper,
-  Stack,
-  IconButton,
-  ToggleButton,
-  ToggleButtonGroup,
-  Select,
-  MenuItem,
-} from "@mui/material";
+import { Container, Typography, Paper } from "@mui/material";
 
 import Filters from "./components/Filters";
 import CompanyList from "./components/CompaniesList";
